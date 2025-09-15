@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Home Page -->
+  <url>
+    <loc>https://sites.google.com/view/herbal-blogging/</loc>
+    <priority>1.0</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <!-- Home Subpage -->
+  <url>
+    <loc>https://sites.google.com/view/herbal-blogging/home</loc>
+    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <!-- Product / Blog Page -->
+  <url>
+    <loc>https://sites.google.com/view/herbal-blogging/achoo-ayurvedic-pain-relief-oil</loc>
+    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+</urlset>
